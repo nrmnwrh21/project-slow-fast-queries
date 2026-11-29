@@ -44,9 +44,9 @@ Execution time (add your own measurements from your machine):
 
 | | Time | Notes |
 |---|---|---|
-| Before | _____ s | |
-| After | _____ s | |
-| Improvement | _____ x faster | Before time divided by after time |
+| Before | _20.513__ s | |
+| After | __1.136___ s | |
+| Improvement | ___18__ x faster | Before time divided by after time |
 
 Both versions return identical results, checked by comparing the top 10 rows.
 
