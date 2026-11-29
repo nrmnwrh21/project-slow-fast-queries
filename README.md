@@ -52,14 +52,21 @@ Both versions return identical results, checked by comparing the top 10 rows.
 
 ## Screenshots
 
-Add screenshots here, for example:
+Before Plan 
+<img width="460" height="140" alt="image" src="https://github.com/user-attachments/assets/f5d29dbc-c8b0-4be8-80cb-e0acd37f4826" />
 
-```
+Before Time
+<img width="720" height="225" alt="image" src="https://github.com/user-attachments/assets/86c51c83-1d90-4e28-80c4-3f66364f8bce" />
+
 screenshots/p2_before_plan.png
 screenshots/p2_before_time.png
-screenshots/p2_after_plan.png
-screenshots/p2_after_time.png
-```
+
+After Plan
+<img width="474" height="116" alt="image" src="https://github.com/user-attachments/assets/d5ff1ca3-b856-47dc-bd3a-26cd67768805" />
+
+
+After Time
+<img width="349" height="233" alt="image" src="https://github.com/user-attachments/assets/c9622a01-2d02-4b92-bcde-d78d77636d81" />
 
 ## How to run
 
