@@ -68,8 +68,8 @@ After Time
 ## How to run
 
 1. Open DB Browser for SQLite (or another SQLite client) and create a new database.
-2. Run `project2_01_setup.sql`, then click **Write Changes**. This builds the fake data and can be re-run safely.
-3. Open `project2_02_slow_vs_fast.sql`. Highlight one statement at a time and press **Ctrl+E**.
+2. Run `slowfastdbque-setup.sql`, then click **Write Changes**. This builds the fake data and can be re-run safely.
+3. Open `slow_vs_fast.sql`. Highlight one statement at a time and press **Ctrl+E**.
 4. Run the Step 1 query and note the time, run the Step 2 indexes, then run the Step 3 query and compare.
 
 To repeat the "before" test, drop the two indexes using the optional lines at the bottom of the file.
