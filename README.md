@@ -44,9 +44,9 @@ Execution time (add your own measurements from your machine):
 
 | | Time | Notes |
 |---|---|---|
-| Before | _20.513__ s | |
+| Before | _20.513_ s | |
 | After | __1.136___ s | |
-| Improvement | ___18__ x faster | Before time divided by after time |
+| Improvement | __18__ x faster | Before time divided by after time |
 
 Both versions return identical results, checked by comparing the top 10 rows.
 
@@ -84,5 +84,5 @@ To repeat the "before" test, drop the two indexes using the optional lines at th
 
 ## Author
 
-[Your name] | Computer Engineering graduate with database engineering internship experience
-[LinkedIn or contact link]
+Nur Munawwarah | Computer Engineering graduate with database engineering internship experience
+| nurmunawwarah1@gmail.com
