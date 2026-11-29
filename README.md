@@ -45,7 +45,7 @@ Execution time (add your own measurements from your machine):
 | | Time | Notes |
 |---|---|---|
 | Before | _20.513_ s | |
-| After | __1.136___ s | |
+| After | __1.116___ s | |
 | Improvement | __18__ x faster | Before time divided by after time |
 
 Both versions return identical results, checked by comparing the top 10 rows.
@@ -57,9 +57,6 @@ Before Plan
 
 Before Time
 <img width="720" height="225" alt="image" src="https://github.com/user-attachments/assets/86c51c83-1d90-4e28-80c4-3f66364f8bce" />
-
-screenshots/p2_before_plan.png
-screenshots/p2_before_time.png
 
 After Plan
 <img width="474" height="116" alt="image" src="https://github.com/user-attachments/assets/d5ff1ca3-b856-47dc-bd3a-26cd67768805" />
